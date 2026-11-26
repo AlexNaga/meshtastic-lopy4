@@ -77,6 +77,8 @@ Key rotation to never trigger casually: only the **full** factory reset (`factor
 2. `list_boards` → confirm the env, or use the known default for the hardware
 3. `pio_flash(env=..., port=..., confirm=True)` for any arch, or `erase_and_flash(env=..., port=..., confirm=True)` for an ESP32 factory install
 
+Pycom LoPy4/FiPy on Expansion Board 3.x is an exception: use PIC firmware-update mode via `pycom-fwtool-cli`, not `pio`/`esptool`. See `variants/esp32/lopy4/README.md`.
+
 ### Inspecting live node state
 
 1. `device_info(port=...)` — short summary (node num, firmware version, region, peer count)

@@ -10,8 +10,8 @@
  *    network to a single GPIO (23), so DIO0/1/2 all map to GPIO23.
  *  - LORA_RESET is not connected on Pycom boards (-1).
  *  - WS2812 RGB LED is on GPIO0 (also the ESP32 boot strap pin / P2).
- *  - Flashing requires manual bootloader entry: tie P2 (GPIO0) to GND, press Reset.
- *    The expansion board has no esptool auto-reset circuitry.
+ *  - Flashing uses Expansion Board 3 PIC firmware-update mode (orange LED),
+ *    not the P2/GPIO0 boot strap; see README.md.
  */
 
 // No GPS on the LoPy4 module
